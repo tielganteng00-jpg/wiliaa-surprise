@@ -1,120 +1,49 @@
 <!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#fff0f6">
-  <title>Untuk Wiliaa 💗</title>
-  <style>
-    :root{--pink:#e879a9;--deep:#b83d75;--pale:#fff0f6;--ink:#65334b}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:linear-gradient(180deg,#fff7fb,#ffe8f1 55%,#fff8fb);overflow-x:hidden}
-    .hero{min-height:94vh;display:grid;place-items:center;text-align:center;padding:36px 20px;position:relative;overflow:hidden}
-    .hero:before,.hero:after{content:"♡";position:absolute;color:#f4b6d0;font-size:clamp(130px,28vw,300px);opacity:.22;animation:float 7s ease-in-out infinite}
-    .hero:before{left:-45px;top:7%}.hero:after{right:-45px;bottom:0;animation-delay:2s}
-    .intro{position:relative;z-index:1;max-width:700px}
-    .eyebrow{letter-spacing:4px;text-transform:uppercase;font:12px Arial,sans-serif;color:var(--deep)}
-    h1{font-size:clamp(48px,10vw,88px);font-weight:normal;margin:16px 0;color:var(--deep)}
-    .hero p{font-size:clamp(17px,4vw,21px);line-height:1.7}
-    button,.btn{border:0;border-radius:999px;background:var(--deep);color:white;padding:14px 24px;font: bold 14px Arial,sans-serif;cursor:pointer;text-decoration:none;display:inline-block;box-shadow:0 8px 22px #b83d7530}
-    button:hover,.btn:hover{transform:translateY(-2px)}
-    section{max-width:960px;margin:auto;padding:70px 20px}
-    .section-title{text-align:center;font-size:clamp(30px,6vw,44px);font-weight:normal;color:var(--deep);margin:0 0 12px}
-    .sub{text-align:center;line-height:1.7;margin:0 auto 32px;max-width:620px}
-    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-    .photo{background:#fff;border:1px solid #f8cadd;padding:10px;border-radius:18px;box-shadow:0 10px 30px #a83c6910}
-    .photo img{width:100%;height:260px;object-fit:cover;border-radius:12px;background:#ffe1ed;display:block}
-    .photo p{text-align:center;margin:12px 4px 6px;font-style:italic}
-    .timeline{max-width:650px;margin:35px auto 0;border-left:2px solid #edb2cb;padding-left:24px}
-    .moment{position:relative;margin:0 0 28px;background:#ffffffb8;padding:18px 20px;border-radius:14px;line-height:1.7}
-    .moment:before{content:"♡";position:absolute;left:-38px;top:16px;color:var(--deep);font-size:22px;background:#fff0f6}
-    .date{font: bold 11px Arial,sans-serif;letter-spacing:2px;color:var(--deep);text-transform:uppercase}
-    .letter{max-width:700px;margin:30px auto 0;text-align:center;background:#fff9fc;border:1px solid #f5c5d8;padding:clamp(24px,6vw,48px);border-radius:22px;box-shadow:0 15px 40px #a83c6910;line-height:1.9}
-    #secret{display:none;text-align:left;white-space:pre-line}
-    .music{text-align:center;padding-top:0}
-    audio{width:min(100%,420px);margin-top:14px}
-    footer{text-align:center;padding:30px 20px 55px;color:#a65a7b;font-style:italic}
-    .heart{position:fixed;bottom:-30px;z-index:5;pointer-events:none;animation:rise 6s linear forwards;color:#e879a9}
-    @keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
-    @keyframes float{50%{transform:translateY(-18px) rotate(8deg)}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
-  </style>
-</head>
-<body>
-  <header class="hero">
-    <div class="intro">
-      <div class="eyebrow">A little place made with love</div>
-      <h1>Wiliaa ♡</h1>
-      <p>Ada beberapa kenangan kecil yang ingin Tiel simpan di satu tempat.<br>Ini untuk kamu.</p>
-      <button onclick="document.querySelector('#memories').scrollIntoView({behavior:'smooth'})">Buka kenangan kita</button>
-    </div>
-  </header>
-
-  <main>
-    <section id="memories">
-      <h2 class="section-title">Our Little Memories</h2>
-      <p class="sub">Beberapa potongan cerita yang selalu punya tempat istimewa.</p>
-      <div class="gallery">
-        <div class="photo"><img src="foto1.jpg" alt="Kenangan pertama kita"><p>“Satu momen yang ingin selalu kuingat.”</p></div>
-        <div class="photo"><img src="foto2.jpg" alt="Kenangan kita"><p>“Hal sederhana jadi berarti karena kamu.”</p></div>
-        <div class="photo"><img src="foto3.jpg" alt="Kenangan manis kita"><p>“Semoga masih banyak cerita berikutnya.”</p></div>
-      </div>
-      <p class="sub" style="font-size:13px;margin-top:16px">Ganti foto1.jpg, foto2.jpg, dan foto3.jpg dengan foto kalian sendiri.</p>
-    </section>
-
-    <section>
-      <h2 class="section-title">Our Story</h2>
-      <p class="sub">Cerita kita tidak harus sempurna untuk menjadi sesuatu yang berharga.</p>
-      <div class="timeline">
-        <div class="moment"><div class="date">Awal cerita</div><strong>Hari kita mulai dekat</strong><br>Tulis di sini bagaimana kalian pertama kali kenal atau mulai dekat.</div>
-        <div class="moment"><div class="date">Kenangan favorit</div><strong>Momen yang paling berkesan</strong><br>Tulis cerita singkat tentang momen favorit kalian.</div>
-        <div class="moment"><div class="date">Hari ini dan seterusnya</div><strong>Masih banyak cerita menunggu</strong><br>Semoga kita terus punya alasan untuk tersenyum dan saling mendukung.</div>
-      </div>
-    </section>
-
-    <section>
-      <h2 class="section-title">A Letter for You</h2>
-      <p class="sub">Ada pesan kecil dari Tiel. Tekan tombol di bawah, ya.</p>
-      <div class="letter">
-        <div id="teaser">Untuk Wiliaa,<br><br>Ada sesuatu yang ingin kusampaikan…</div>
-        <button id="openLetter" onclick="openSecret()">Buka surat kecil 💌</button>
-        <div id="secret">Untuk Wiliaa,
-
-Terima kasih sudah hadir dan menjadi bagian dari hari-hariku. Aku membuat halaman kecil ini supaya beberapa kenangan kita punya tempat untuk disimpan.
-
-Aku mungkin tidak selalu pandai merangkai kata, tapi aku berharap kamu tahu bahwa setiap momen sederhana bersama kamu berarti.
-
-Semoga kita terus bertumbuh, saling mendukung, dan membuat lebih banyak kenangan baik.
-
-Dengan sayang,
-Tiel ♡</div>
-      </div>
-    </section>
-
-    <section class="music">
-      <h2 class="section-title">A Song for Us</h2>
-      <p class="sub">Putar lagu pilihanmu sambil melihat kenangan kita. Musik hanya mulai setelah kamu menekan tombol play.</p>
-      <audio controls preload="none">
-        <source src="musik.mp3" type="audio/mpeg">
-        Browser kamu tidak mendukung pemutar audio.
-      </audio>
-      <p style="font:12px Arial,sans-serif;color:#a65a7b">Tambahkan file lagu bernama <b>musik.mp3</b> di folder yang sama.</p>
-    </section>
-  </main>
-  <footer>Dibuat dengan sepenuh hati oleh Tiel, untuk Wiliaa ♡</footer>
-  <script>
-    function openSecret(){
-      document.getElementById('teaser').style.display='none';
-      document.getElementById('openLetter').style.display='none';
-      document.getElementById('secret').style.display='block';
-      for(let i=0;i<14;i++) setTimeout(makeHeart,i*130);
-    }
-    function makeHeart(){
-      const h=document.createElement('div');h.className='heart';h.textContent=['♡','♥','✧'][Math.floor(Math.random()*3)];
-      h.style.left=Math.random()*100+'vw';h.style.fontSize=(16+Math.random()*22)+'px';h.style.animationDuration=(4+Math.random()*3)+'s';
-      document.body.appendChild(h);setTimeout(()=>h.remove(),7500);
-    }
-  </script>
-</body>
-</html>
+<html lang="id"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff1f6"><title>Untuk Wiliaa ♡</title>
+<style>
+:root{--pink:#b83f78;--ink:#573348}*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,#fff7fa,#ffedf4 60%,#fff8fb);color:var(--ink);font-family:Georgia,serif}
+.hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:45px 22px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"♡";position:absolute;color:#f7d6e4;font-size:190px;opacity:.55}.hero:before{left:-25px;top:15px}.hero:after{right:-30px;bottom:-40px}
+.intro{max-width:700px;position:relative;z-index:1}.eyebrow{font:12px Arial;letter-spacing:5px;text-transform:uppercase;color:#a96a87}
+h1{font-size:clamp(58px,13vw,96px);line-height:1;margin:18px 0;color:var(--pink)}
+.lead{font-size:clamp(20px,4vw,29px);line-height:1.6;margin:20px auto 30px}
+.btn{border:0;border-radius:40px;background:var(--pink);color:white;padding:16px 28px;font:600 16px Arial;text-decoration:none;display:inline-block;box-shadow:0 10px 25px #b83f7828;cursor:pointer}
+section{padding:68px 20px;max-width:1050px;margin:auto}.section-title{text-align:center;color:var(--pink);font-size:clamp(36px,7vw,54px);margin:0 0 12px}
+.sub{text-align:center;font:14px/1.7 Arial;color:#956b80;margin:0 auto 34px;max-width:600px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.photo{background:white;padding:10px 10px 18px;border-radius:18px;box-shadow:0 10px 30px #8b46601a}
+.photo img{display:block;width:100%;height:330px;object-fit:cover;border-radius:12px}.caption{text-align:center;font-size:18px;margin:14px 4px 0}
+.letter{max-width:720px;margin:auto;background:#fffafd;border:1px solid #f8d7e5;border-radius:24px;padding:clamp(24px,6vw,48px);box-shadow:0 15px 40px #a44b7115;font-size:20px;line-height:1.9}
+.letter p{margin:0 0 16px}.sign{color:var(--pink);font-style:italic;text-align:right;margin-top:20px!important}
+.music{text-align:center;padding-top:8px}.music-note{font:13px/1.7 Arial;color:#956b80;margin-top:12px}
+footer{text-align:center;padding:40px 20px 55px;color:#a36f88;font:13px Arial}
+@media(max-width:560px){.photo img{height:290px}.hero{min-height:82vh}}
+</style></head><body>
+<header class="hero"><div class="intro"><div class="eyebrow">A little place made with love</div>
+<h1>Wiliaa ♡</h1><p class="lead">Ada beberapa kenangan kecil yang ingin Tiel simpan di satu tempat.<br>Ini untuk kamu.</p>
+<a class="btn" href="#kenangan">Buka kenangan kita</a></div></header>
+<main><section id="kenangan"><h2 class="section-title">Our Little Memories</h2>
+<p class="sub">Potongan hari sederhana yang jadi berharga karena pernah kita lewati.</p>
+<div class="gallery">
+<article class="photo"><img src="kenangan-sekolah.jpg" alt="Kenangan bersama di sekolah"><p class="caption">Satu hari, satu cerita ♡</p></article>
+<article class="photo"><img src="hari-sertifikat.jpg" alt="Kenangan hari sertifikat"><p class="caption">Hari yang patut dikenang</p></article>
+<article class="photo"><img src="air-terjun-1.jpg" alt="Foto bersama di air terjun"><p class="caption">Cerita di balik perjalanan</p></article>
+<article class="photo"><img src="air-terjun-2.jpg" alt="Kenangan di air terjun"><p class="caption">Momen kecil yang manis</p></article>
+<article class="photo"><img src="pramuka.jpg" alt="Kenangan kegiatan Pramuka"><p class="caption">Satu lagi cerita kita</p></article>
+</div></section>
+<section><h2 class="section-title">A Little Letter</h2><p class="sub">Ada pesan kecil yang ingin disampaikan.</p>
+<div class="letter"><p>Untuk Wiliaa,</p>
+<p>Terima kasih sudah menjadi bagian dari banyak cerita dan momen yang Tiel simpan. Mungkin foto-foto ini terlihat sederhana, tetapi setiap gambar punya cerita tersendiri.</p>
+<p>Semoga saat kamu melihat halaman ini, kamu bisa tersenyum dan mengingat hal-hal baik yang pernah kita lalui. Semoga ke depannya ada lebih banyak cerita indah untuk dikenang.</p>
+<p class="sign">Dari, Tiel ♡</p></div></section>
+<section class="music"><h2 class="section-title">A Song for You</h2><p class="sub">Putar musiknya sambil melihat kenangan kita.</p>
+<button class="btn" id="musicButton" type="button">♫ Putar musik</button><audio id="song" src="musik.mp3" preload="none" loop></audio>
+<p class="music-note" id="musicNote">Tambahkan audio bernama <b>musik.mp3</b> ke folder ini agar tombol musik berfungsi. Musik mulai setelah tombol ditekan.</p></section></main>
+<footer>Dibuat dengan sepenuh hati · Tiel untuk Wiliaa ♡</footer>
+<script>
+const song=document.getElementById('song'),button=document.getElementById('musicButton'),note=document.getElementById('musicNote');
+button.addEventListener('click',async()=>{if(song.paused){try{await song.play();button.textContent='Ⅱ Jeda musik';note.textContent='Sedang diputar ♡'}catch(e){note.textContent='File musik belum tersedia. Upload musik.mp3 ke folder yang sama dengan index.html.'}}else{song.pause();button.textContent='♫ Putar musik';note.textContent='Musik dijeda.'}});
+</script></body></html>
